@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Eliminación de datos · Ruleta Blitz</title>
+<meta name="description" content="Cómo solicitar la eliminación de tus datos en la aplicación Ruleta Blitz.">
+<style>
+  :root{
+    --bg:#0b1329; --card:#111c38; --text:#e9eefb; --muted:#a8b4cf;
+    --gold:#ffb612; --line:rgba(255,255,255,.10); --link:#7db6ff;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    background:linear-gradient(180deg,#0b1329 0%,#0e1830 100%);
+    color:var(--text);
+    font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.65; font-size:16px;
+  }
+  .wrap{max-width:820px;margin:0 auto;padding:32px 20px 64px}
+  header{border-bottom:2px solid var(--gold);padding-bottom:18px;margin-bottom:28px}
+  .kicker{color:var(--gold);font-weight:800;letter-spacing:.12em;font-size:12px;text-transform:uppercase;margin:0 0 8px}
+  h1{font-size:clamp(24px,5vw,34px);line-height:1.15;margin:0 0 8px}
+  .updated{color:var(--muted);font-size:14px;margin:0}
+  h2{font-size:19px;margin:30px 0 10px;color:var(--gold)}
+  p,li{color:var(--text)}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:18px 0}
+  a{color:var(--link)}
+  code{background:rgba(255,255,255,.08);padding:2px 6px;border-radius:6px;font-size:14px}
+  footer{margin-top:40px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:14px}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <header>
+    <p class="kicker">Ruleta Blitz</p>
+    <h1>Eliminación de datos</h1>
+    <p class="updated">Última actualización: 1 de diciembre de 2026</p>
+  </header>
+
+  <p>
+    Esta página explica cómo solicitar la eliminación de los datos asociados a la aplicación
+    <strong>Ruleta Blitz</strong>, desarrollada por <strong>Ulises</strong>.
+  </p>
+
+  <h2>1. Datos que guarda la app</h2>
+  <div class="card">
+    <ul>
+      <li><strong>En tu dispositivo:</strong> nombres de participantes, equipos activados, asignaciones del sorteo y preferencias (sonido, modo de asignación).</li>
+      <li><strong>En salas en vivo:</strong> el apodo o nombre que escribes para una sala y un identificador anónimo de sesión, guardados temporalmente en Firebase mientras la sala está abierta.</li>
+    </ul>
+  </div>
+
+  <h2>2. Cómo eliminar tus datos</h2>
+  <p><strong>Opción A · Datos locales (inmediato)</strong></p>
+  <p>
+    Abre los ajustes de Android → <em>Aplicaciones</em> → <em>Ruleta Blitz</em> → <em>Almacenamiento</em> →
+    <em>Borrar datos</em>. También puedes desinstalar la app. Esto elimina de inmediato todos los datos
+    guardados en el dispositivo.
+  </p>
+  <p><strong>Opción B · Datos de salas en vivo (por correo)</strong></p>
+  <p>
+    Las salas en vivo se borran automáticamente al cerrarlas el anfitrión. Si necesitas eliminar datos
+    de una sala antes de ese momento, escríbenos a
+    <a href="mailto:ulises4061@gmail.com?subject=Eliminaci%C3%B3n%20de%20datos%20-%20Ruleta%20Blitz">ulises4061@gmail.com</a>
+    indicando el código de la sala (6 caracteres) y el apodo usado. Atenderemos la solicitud en un plazo
+    máximo de 7 días hábiles.
+  </p>
+
+  <h2>3. Qué se elimina y qué se conserva</h2>
+  <div class="card">
+    <ul>
+      <li><strong>Se elimina:</strong> apodos, identificadores anónimos de sesión y datos de la sala en Firebase; nombres de participantes, equipos, asignaciones y preferencias en el dispositivo.</li>
+      <li><strong>Se conserva:</strong> nada. La app no crea cuentas, no usa correo electrónico ni teléfono y no mantiene historiales en servidores propios.</li>
+    </ul>
+  </div>
+
+  <h2>4. Contacto</h2>
+  <p>
+    Responsable: Ulises · Correo:
+    <a href="mailto:ulises4061@gmail.com">ulises4061@gmail.com</a>
+  </p>
+
+  <footer>
+    <p>Consulta también la <a href="privacy-policy.html">Política de Privacidad</a> de Ruleta Blitz.</p>
+  </footer>
+</main>
+</body>
+</html>
